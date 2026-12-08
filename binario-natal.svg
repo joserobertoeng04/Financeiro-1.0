@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="r" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d84315"/></marker>
+    <marker id="g" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect width="900" height="720" fill="#f3efe6"/>
+  <!-- mar -->
+  <path d="M700,0 L900,0 L900,720 L800,720 C770,560 790,420 740,300 C710,200 730,100 700,0 Z" fill="#bfe0f5"/>
+  <text x="820" y="360" font-size="18" fill="#3a7ca5" font-style="italic" transform="rotate(-90 820 360)">Oceano Atlântico</text>
+  <!-- Rio Potengi -->
+  <path d="M0,70 C200,60 400,90 640,40 L700,30" stroke="#bfe0f5" stroke-width="22" fill="none"/>
+  <text x="120" y="55" font-size="13" fill="#3a7ca5" font-style="italic">Rio Potengi</text>
+  <!-- Via Costeira -->
+  <path d="M705,230 C735,330 725,450 760,560 L790,700" stroke="#999" stroke-width="5" fill="none"/>
+  <text x="745" y="610" font-size="12" fill="#666" transform="rotate(75 745 610)">Via Costeira</text>
+  <!-- BR-101 -->
+  <path d="M60,200 C120,350 160,500 200,720" stroke="#999" stroke-width="7" fill="none"/>
+  <text x="75" y="470" font-size="13" fill="#666" transform="rotate(75 75 470)">BR-101</text>
+
+  <!-- Prudente de Morais (sul, mão única) -->
+  <path d="M520,150 C530,260 520,380 540,500 C550,570 560,640 580,700" stroke="#d84315" stroke-width="10" fill="none" opacity=".9"/>
+  <!-- Salgado Filho (norte, mão única) -->
+  <path d="M400,700 C390,620 380,540 370,460 C355,360 365,250 385,150" stroke="#1565c0" stroke-width="10" fill="none" opacity=".9"/>
+
+  <!-- setas Prudente (sul) -->
+  <path d="M522,230 L526,300" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+  <path d="M526,380 L532,450" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+  <path d="M546,530 L556,600" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+  <!-- setas Salgado (norte) -->
+  <path d="M395,640 L388,570" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+  <path d="M376,500 L368,430" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+  <path d="M362,330 L366,260" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+
+  <!-- rótulos -->
+  <rect x="560" y="190" width="150" height="62" rx="8" fill="#fff" stroke="#d84315"/>
+  <text x="572" y="212" font-size="14" font-weight="bold" fill="#d84315">Prudente de Morais</text>
+  <text x="572" y="230" font-size="12" fill="#333">Zona Leste → Zona Sul</text>
+  <text x="572" y="245" font-size="12" fill="#333">(mão única, sentido sul)</text>
+
+  <rect x="170" y="240" width="150" height="62" rx="8" fill="#fff" stroke="#1565c0"/>
+  <text x="182" y="262" font-size="14" font-weight="bold" fill="#1565c0">Salgado Filho</text>
+  <text x="182" y="280" font-size="12" fill="#333">Parnamirim → Natal</text>
+  <text x="182" y="295" font-size="12" fill="#333">(mão única, sentido norte)</text>
+
+  <!-- pontos de referência -->
+  <circle cx="450" cy="400" r="26" fill="#c8e6c9" stroke="#2e7d32"/>
+  <text x="450" y="404" font-size="11" text-anchor="middle" fill="#1b5e20">Arena</text>
+  <text x="450" y="416" font-size="11" text-anchor="middle" fill="#1b5e20">das Dunas</text>
+
+  <text x="450" y="130" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">NATAL – Zona Central / Leste</text>
+  <text x="450" y="650" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">PARNAMIRIM ↓</text>
+  <text x="130" y="620" font-size="13" fill="#555">Zona Sul →</text>
+
+  <!-- conexão BR-101 -->
+  <path d="M580,690 C500,700 300,700 205,700" stroke="#d84315" stroke-width="3" stroke-dasharray="7 5" fill="none" marker-end="url(#r)"/>
+  <text x="400" y="690" font-size="11" fill="#d84315" text-anchor="middle">acesso à BR-101</text>
+
+  <!-- legenda -->
+  <rect x="20" y="20" width="250" height="100" rx="8" fill="#fff" stroke="#bbb"/>
+  <text x="32" y="42" font-size="14" font-weight="bold">Binário proposto</text>
+  <line x1="32" y1="60" x2="72" y2="60" stroke="#1565c0" stroke-width="8"/><text x="82" y="64" font-size="12">Salgado Filho: só sobe (norte)</text>
+  <line x1="32" y1="82" x2="72" y2="82" stroke="#d84315" stroke-width="8"/><text x="82" y="86" font-size="12">Prudente de Morais: só desce (sul)</text>
+  <text x="32" y="106" font-size="11" fill="#777">Esquema ilustrativo, fora de escala</text>
+
+  <!-- norte -->
+  <text x="860" y="40" font-size="14" font-weight="bold" fill="#333">N</text>
+  <path d="M866,80 L866,48" stroke="#333" stroke-width="3" marker-end="url(#g)"/>
+</svg>
